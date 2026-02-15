@@ -1,0 +1,14 @@
+{
+  "frontend/src/App.tsx": "Main application component with theme provider, authentication state management, profile setup modal, Stripe configuration modal, layout structure including header, main content, footer, enhanced SEO meta tags with canonical URLs and Open Graph tags, and document title set to \"Inawly LLC - Luxury Watches\".",
+  "frontend/src/hooks/useQueries.ts": "Custom React Query hooks for all backend operations including products, cart management, user profiles, orders, Stripe configuration, and brand content with proper state invalidation.",
+  "frontend/src/components/Header.tsx": "Responsive navigation header with \"Inawly LLC\" branding, menu links, shopping cart with item count badge, login/logout functionality, and mobile menu drawer.",
+  "frontend/src/components/Footer.tsx": "Footer component with \"Inawly LLC\" brand information, navigation links, social media icons, and attribution to caffeine.ai with love icon.",
+  "frontend/src/components/CartSheet.tsx": "Shopping cart side panel with item list, quantity controls, remove functionality, total calculation, and checkout button that integrates with Stripe.",
+  "frontend/src/components/ProfileSetupModal.tsx": "Modal dialog for first-time user profile setup requiring name, email, phone, and shipping address with form validation.",
+  "frontend/src/components/StripeSetupModal.tsx": "Admin-only modal for configuring Stripe payment integration with secret key and allowed countries, shown only when Stripe is not yet configured.",
+  "frontend/src/components/ProductCard.tsx": "Product card component displaying watch image, brand, name, price, featured badge, and add-to-cart button with click-to-view-details functionality.",
+  "frontend/src/components/ProductDetailModal.tsx": "Full product detail modal with image gallery, specifications, material info, collection details, and add-to-cart functionality.",
+  "frontend/src/pages/HomePage.tsx": "Main landing page with hero section, features showcase, featured products grid, complete collection, brand story section with Inawly LLC references, and contact information section that displays backend ContactInfo data including admin@inawly.store email.",
+  "frontend/src/index.css": "Global styles with OKLCH color system defining premium dark theme with elegant color palette for luxury aesthetic, custom font families for headings and body text.",
+  "frontend/tailwind.config.js": "Tailwind configuration with extended color tokens, custom font families (Inter and Playfair Display), luxury shadow effects, and design system tokens for premium aesthetic."
+}
